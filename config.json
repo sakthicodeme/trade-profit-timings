@@ -1,0 +1,14 @@
+{
+  "appFile": "app/GuruAgasthiya.html",
+  "timezone": "Asia/Kolkata",
+  "locations": [
+    { "name": "Chennai", "lat": 13.088, "lon": 80.278 },
+    { "name": "Salem",   "lat": 11.654, "lon": 78.155 }
+  ],
+  "mode": "strong",
+  "ayanamsa": "kp",
+  "window": { "from": "09:15", "to": "15:30" },
+  "skipWeekends": true,
+  "reminderMinutesBefore": [5],
+  "calendarColorId": "10"
+}
